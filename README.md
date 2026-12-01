@@ -489,6 +489,7 @@
 
 **USEFUL**
 
+- [BestJSON](https://bestjson.com/) Free browser-based tools to format, validate and compare JSON webhook samples and configuration data locally, without signup.
 - [Foundrs: 25](http://foundrs.com/) Co-founder equity calculator.
 - [Ad Spend Calculator: 20](http://ad-spend-calculator.qwilr.com/) Should my startup pay to advertise?
 - [HowMuchToMakeAnApp: 22](http://howmuchtomakeanapp.com/estimator) Calculate the cost of a mobile application.
