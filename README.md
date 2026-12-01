@@ -362,6 +362,7 @@
 - [Copy Paste Character: 10](http://copypastecharacter.com/) Click to copy.
 - [Window Resizer: 9](https://chrome.google.com/webstore/detail/window-resizer/kkelicaakdanhinjdeammmilcgefonfh/details?hl=en) See how it looks on various screen resolutions.
 - [Sonics: 12](http://www.sonics.io/) Free packs of UI sounds and sound effects delivered to your inbox every month.
+- [PdfWord](https://pdfwordtools.pages.dev) 61 free PDF tools that run 100% in your browser.
 
 **FREE DEVELOP / CODE THINGS**
 
