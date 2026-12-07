@@ -119,6 +119,7 @@
 - [ImageOptimizer: 10](http://www.imageoptimizer.net/Pages/Home.aspx) Resize, compress and optimize your image files.
 - [ImageOptim: 4](https://imageoptim.com/) Makes images take up less disk space & load faster.
 - [Smush.it: 5](https://wordpress.org/plugins/wp-smushit/) Image optimizer WordPress plugin.
+- [LocalFileKit](https://www.getlocalfilekit.com/) Compress, resize and convert images (JPG, PNG, WebP, AVIF) in your browser. Files stay on your device, nothing is uploaded.
 - [Dunnnk: 18](http://dunnnk.com/) Beautiful mockups.
 - [InstaMockup: 19](http://www.instamockup.com/) Create beautiful screenshots of your app or website.
 
