@@ -227,6 +227,7 @@
 - [Web3Canvas: 14](http://web3canvas.com/) PSD Freebies, HTML Snippets, Inspirations & Tutorials.
 - [SketchAppResources: 11](http://www.sketchappsources.com/) Free graphical resources.
 - [Placeit Freebies: 13](http://freebies.placeit.net/) Freebies delivered right to your Dropbox.
+- [Mint Free 3D Models](https://mint.gg/free-3d-models) Thousands of free CC0 1.0 GLB 3D models across 38 categories, downloadable with no account required.
 
 **COLOR PICKERS**
 
