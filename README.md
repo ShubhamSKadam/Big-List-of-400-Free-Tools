@@ -389,6 +389,7 @@
 - [Creator: 7](https://creator.ionic.io/) Build better Ionic apps, faster.
 - [DevFreeCasts: 5](http://devfreecasts.org/) A huge collection of free screencasts for developers.
 - [Cody: 13](https://codyhouse.co/) A free library of HTML, CSS, JS nuggets.
+- [QuorumProof Spreadsheet Compare](https://quorumproof.com/tools/spreadsheet-compare/) Free browser-based CSV and spreadsheet diff utility with zero account or file upload.
 
 **BACKGROUND SOUND TO FOCUS**
 
