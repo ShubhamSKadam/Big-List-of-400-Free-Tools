@@ -497,3 +497,4 @@
 - [Startup Equity Calculator: 16](http://startupequity.io/) Figure out how much equity to grant new hires in seconds.
 - [ToolsNook](https://www.toolsnook.com/) Free calculators for VAT, margin, break-even and freelance rates — built for small businesses, no signup required.
 - [SmartBizCalc](https://smartbizcalc.com) 370+ free small business calculators: startup costs, break-even, payroll tax, S-corp savings, workers comp, contractor pricing, and more — no signup.
+- [Health Vietnam Clinical Calculators](https://healthvietnam.com/en/tools) 41 free validated clinical & nutrition calculators (16 core interactive tools + screeners including WHO Asia-Pacific BMI, CKD-EPI 2021 eGFR, and AHA PREVENT 2024), 5 `SKILL.md` agent skills, and zero-auth Remote MCP (`https://healthvietnam.com/mcp`) — no signup required.
