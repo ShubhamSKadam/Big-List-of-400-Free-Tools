@@ -497,3 +497,4 @@
 - [Startup Equity Calculator: 16](http://startupequity.io/) Figure out how much equity to grant new hires in seconds.
 - [ToolsNook](https://www.toolsnook.com/) Free calculators for VAT, margin, break-even and freelance rates — built for small businesses, no signup required.
 - [SmartBizCalc](https://smartbizcalc.com) 370+ free small business calculators: startup costs, break-even, payroll tax, S-corp savings, workers comp, contractor pricing, and more — no signup.
+- [AutoCat](https://autocatsol.com/) 176 free browser tools — PDF merge, image compression, password and QR generators, text and JSON utilities, plus a Solana token risk scanner. No sign-up.
