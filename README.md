@@ -362,6 +362,7 @@
 - [Copy Paste Character: 10](http://copypastecharacter.com/) Click to copy.
 - [Window Resizer: 9](https://chrome.google.com/webstore/detail/window-resizer/kkelicaakdanhinjdeammmilcgefonfh/details?hl=en) See how it looks on various screen resolutions.
 - [Sonics: 12](http://www.sonics.io/) Free packs of UI sounds and sound effects delivered to your inbox every month.
+- [CECO PDF](https://cecopdf.com/) Fix a wrong word in a PDF or a scan in the document's own font, checked so nothing else on the page changes. Correcting is free to try (10 a day; €0.99 to download a corrected document); merge, split, compress, convert and OCR too.
 
 **FREE DEVELOP / CODE THINGS**
 
