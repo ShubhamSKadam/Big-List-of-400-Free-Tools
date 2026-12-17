@@ -186,6 +186,7 @@
 - [Disqus: 1](https://disqus.com/) Build a community of active readers & commenters.
 - [App Review Monitor: 3](https://launchkit.io/reviews) App reviews delivered to Slack and your inbox.
 - [Presskit Generator: 6](http://presskitgenerator.com/) Generate a Press Kit for your iOS App for free.
+- [SpokesX Short-Form Video Tools](https://www.spokesx.com/tools) Free browser tools for TikTok, Reels and YouTube Shorts — 9:16 caption safe-zone checker, speaking-time script timer, storyboard shot planner, and hook A/B test matrix with no signup.
 - [Free Survey Creator: 19](http://www.freesurveycreator.com/) Create a survey. Get user feedback for free.
 - [Fireship](https://www.youtube.com/@Fireship) Get updated on latest news in tech. Learn, reresh some tech stacks through fun tutorials.
 
