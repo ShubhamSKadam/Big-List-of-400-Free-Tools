@@ -94,7 +94,7 @@
 - [SEO Site Checkup: 8](http://seositecheckup.com/) Check your website’s SEO problems for free.
 - [Hubspot Marketing Grader: 1](https://marketing.grader.com/) Grade your marketing.
 - [SimilarWeb: 4](https://www.similarweb.com/) Analyze website statistics for any domain.
-- [Alexa Ranking: 7](https://www.alexa.com/) Analytical insights to analyze any site’s rank.
+- [Vaneform](https://vaneform.com/) Check estimated monthly visits, traffic sources and top countries for a website. Guests get three new lookups a day.
 - [SERPs Rank Checker: 9](https://serps.com/tools/rank_checker) Free keyword rank & SERP checker.
 - [OpenLinkProfiler: 6](http://openlinkprofiler.org/) The freshest backlinks, for free.
 - [Keywordtool.io: 16](http://keywordtool.io/) Free alternative to Google Keyword Planner.
