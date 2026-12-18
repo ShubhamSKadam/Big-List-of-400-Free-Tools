@@ -362,6 +362,7 @@
 - [Copy Paste Character: 10](http://copypastecharacter.com/) Click to copy.
 - [Window Resizer: 9](https://chrome.google.com/webstore/detail/window-resizer/kkelicaakdanhinjdeammmilcgefonfh/details?hl=en) See how it looks on various screen resolutions.
 - [Sonics: 12](http://www.sonics.io/) Free packs of UI sounds and sound effects delivered to your inbox every month.
+- [Qiayan Tools](https://tools.qiayanai.com/) Free browser-based toolbox with 846+ online tools for PDF, images, video, subtitles, CSV and developer tasks; no signup, files stay in the browser.
 
 **FREE DEVELOP / CODE THINGS**
 
