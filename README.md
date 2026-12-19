@@ -250,6 +250,7 @@
 - [Colllor: 9](http://colllor.com/) Color palette generator.
 - [Palette for Chrome: 5](https://chrome.google.com/webstore/detail/palette-for-chrome/oolpphfmdmjbojolagcbgdemojhcnlod) Creates a color palette from any image.
 - [PLTTS: 2](http://www.pltts.me/) Free color picker.
+- [Color Temperature Kelvin Chart](https://blenderapi.com/render-glossary/color/color-temperature-kelvin/) Free browser chart that turns 1000K to 15000K color temperature into sRGB hex, linear RGB and mired values, no signup.
 
 **INSPIRATION**
 
