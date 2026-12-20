@@ -407,6 +407,7 @@
 
 - [Self Control: 13](http://selfcontrolapp.com/) Mac: free application to help you avoid distracting websites.
 - [Cold Turkey: 15](http://getcoldturkey.com/) Windows: temporarily block yourself off distracting websites.
+- [Visual Timer](https://visualtimer.org/) Free browser countdown timer with a shrinking visual disc for distraction-free focus sessions and time-boxing — no signup required.
 
 **ORGANIZE & COLLABORATE**
 
