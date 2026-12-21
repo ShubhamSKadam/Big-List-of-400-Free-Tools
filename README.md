@@ -430,6 +430,7 @@
 - [Any.do: 4](http://www.any.do/) Get things done with your team.
 - [Asana: 2](https://asana.com/) Teamwork without email.
 - [GoToMeeting: 4](https://free.gotomeeting.com/) Online meetings without the hassle.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 **DIGITAL NOMADS & REMOTE WORKING**
 
