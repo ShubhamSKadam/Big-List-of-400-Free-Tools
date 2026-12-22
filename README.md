@@ -110,6 +110,7 @@
 - [XML Sitemaps: 7](https://www.xml-sitemaps.com/) Sitemap generator that creates XML & HTML variants.
 - [Shopify E-commerce Report: 5](https://ecommerce.shopify.com/grader) Get your free Ecommerce report.
 - [W3C validator: 7](https://validator.w3.org/) Easy-to-use markup validation service.
+- [Seonix SEO Tools](https://seonix.ai/tools) 14 free checkers and generators with no signup: meta tags, redirects, robots.txt, sitemaps, schema markup and AI crawler access.
 
 **FREE IMAGE OPTIMIZERS**
 
