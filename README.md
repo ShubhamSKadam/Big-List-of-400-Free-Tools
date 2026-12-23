@@ -110,6 +110,7 @@
 - [XML Sitemaps: 7](https://www.xml-sitemaps.com/) Sitemap generator that creates XML & HTML variants.
 - [Shopify E-commerce Report: 5](https://ecommerce.shopify.com/grader) Get your free Ecommerce report.
 - [W3C validator: 7](https://validator.w3.org/) Easy-to-use markup validation service.
+- [Site Access Check](https://siteaccesscheck.com/en) Free WCAG 2.2 accessibility scan of any page, no signup, issues grouped by severity (useful for the European Accessibility Act and ADA).
 
 **FREE IMAGE OPTIMIZERS**
 
