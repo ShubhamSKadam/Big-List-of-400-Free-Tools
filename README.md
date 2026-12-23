@@ -110,6 +110,7 @@
 - [XML Sitemaps: 7](https://www.xml-sitemaps.com/) Sitemap generator that creates XML & HTML variants.
 - [Shopify E-commerce Report: 5](https://ecommerce.shopify.com/grader) Get your free Ecommerce report.
 - [W3C validator: 7](https://validator.w3.org/) Easy-to-use markup validation service.
+- [InstantSite Schema Generator](https://tryinstantsite.com/tools/local-business-schema-generator.html) Free form that writes LocalBusiness schema code.
 
 **FREE IMAGE OPTIMIZERS**
 
