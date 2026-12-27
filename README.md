@@ -110,6 +110,7 @@
 - [XML Sitemaps: 7](https://www.xml-sitemaps.com/) Sitemap generator that creates XML & HTML variants.
 - [Shopify E-commerce Report: 5](https://ecommerce.shopify.com/grader) Get your free Ecommerce report.
 - [W3C validator: 7](https://validator.w3.org/) Easy-to-use markup validation service.
+- [AgencyX Website SEO Checker](https://agencyx.dev/tools/website-seo-checker) Score any page out of 100 across 31 SEO and technical checks, with plain-English fixes. No signup.
 
 **FREE IMAGE OPTIMIZERS**
 
