@@ -110,6 +110,7 @@
 - [XML Sitemaps: 7](https://www.xml-sitemaps.com/) Sitemap generator that creates XML & HTML variants.
 - [Shopify E-commerce Report: 5](https://ecommerce.shopify.com/grader) Get your free Ecommerce report.
 - [W3C validator: 7](https://validator.w3.org/) Easy-to-use markup validation service.
+- [QuickSummit Redirect Map Checker](https://quicksummit.net/redirect-map-checker/) Check up to 500 planned redirects for loops, chains and conflicting targets in your browser.
 
 **FREE IMAGE OPTIMIZERS**
 
