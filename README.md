@@ -456,6 +456,7 @@
 - [Assembly: 16](https://assembly.com/) Co-create new ideas no matter where they are.
 - [CoFoundersLab: 14](https://www.cofounderslab.com/) Find a co-founder in any city, any industry.
 - [Founder2be: 8](http://www.founder2be.com/) Find a co-founder for your startup.
+- [clinko.ai](https://clinko.ai/en/tools/match-brief) Describe your project, the skills you need and a trial you could run with a potential co-founder.
 
 **LEARN**
 
