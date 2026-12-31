@@ -389,6 +389,7 @@
 - [Creator: 7](https://creator.ionic.io/) Build better Ionic apps, faster.
 - [DevFreeCasts: 5](http://devfreecasts.org/) A huge collection of free screencasts for developers.
 - [Cody: 13](https://codyhouse.co/) A free library of HTML, CSS, JS nuggets.
+- [Zipline](https://zipline.fast) Hosted Linux machines for GitHub Actions jobs. Free for 12,000 vCPU-minutes a month.
 
 **BACKGROUND SOUND TO FOCUS**
 
