@@ -444,6 +444,7 @@
 
 **DISCOVER TOOLS & STARTUPS**
 
+- [Altworthy](https://altworthy.com/) Compare alternatives to Big Tech apps and check who owns each service.
 - [Product Hunt: 32](https://www.producthunt.com/) Curation of the best new products, every day.
 - [Angellist: 21](https://angel.co/) Where the world meets startups.
 - [Beta List: 24](http://betalist.com/) Discover and get early access to tomorrow’s startups.
