@@ -30,6 +30,7 @@
 - [Wave: 39](https://www.waveapps.com/) Free & easy accounting, invoicing and more.
 - [Invoice.to: 51](http://invoice.to/) Free invoice generator.
 - [InvoiceGen](https://invoice-generator.shop/) Free invoice generator with no sign-up — invoices, quotes, receipts and purchase orders in 160+ currencies, instant PDF download.
+- [obop](https://github.com/SpaceCorps/obop#from-a-lead-to-an-invoice) Free self-hosted invoicing for teams that want to turn sales orders into draft invoices.
 
 **FREE LEGAL DOCS**
 
