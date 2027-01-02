@@ -5,6 +5,7 @@
 **FREE WEBSITE**
 
 - [HTML5 UP: 98](http://html5up.net/) Responsive HTML5 and CSS3 site templates.
+- [WhiteLabelSaaS](https://whitelabelsaas.io) Free directory comparing 90+ white-label SaaS platforms for agencies with wholesale pricing and a reseller margin calculator.
 - [Bootswatch: 53](https://bootswatch.com/) Free themes for Bootstrap.
 - [Templated: 50](http://templated.co/) A collection of 845 free CSS & HTML5 site templates.
 - [WordPress.org 34](https://wordpress.org/) | [WordPress.com: 30](https://wordpress.com/) Create your new website for free.
